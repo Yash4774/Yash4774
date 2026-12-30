@@ -1,22 +1,22 @@
 <div align="center">
 
-<!-- HERO SECTION -->
+<!-- ANIMATED HERO -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&duration=2400&pause=900&color=22D3EE&center=true&vCenter=true&width=820&height=72&lines=Sahil+Srivastava;AI%2FML+Learner;Python+Developer" width="100%" alt="Sahil Srivastava" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&duration=2400&pause=900&color=22D3EE&center=true&vCenter=true&width=820&height=72&lines=Sahil+Srivastava;AI%2FML+Learner;Python+Developer" width="100%" />
 
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:172554,100:312E81&height=3&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:22D3EE,50:6366F1,100:A78BFA" width="100%"/>
 
 <h3>Building practical AI, machine learning & web projects</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2600&pause=800&color=A78BFA&center=true&vCenter=true&width=820&height=48&lines=Exploring+RAG%2C+NLP+and+computer+vision;Learning+CNNs%2C+RNNs+and+deep+learning;Turning+ideas+into+useful+software" width="100%" alt="Animated interests"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2600&pause=800&color=A78BFA&center=true&vCenter=true&width=820&height=48&lines=Exploring+RAG%2C+NLP+and+computer+vision;Learning+CNNs%2C+RNNs+and+deep+learning;Turning+ideas+into+useful+software" width="100%"/>
 
 <br/>
 
-<img src="https://img.shields.io/badge/AI%20%26%20ML-Explorer-0891B2?style=for-the-badge&logo=googlecolab&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Open%20To-Collaborate-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI%20%26%20ML-EXPLORER-0891B2?style=for-the-badge&logo=googlecolab&logoColor=white"/>
+<img src="https://img.shields.io/badge/PYTHON-DEVELOPER-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATE-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+
+<br/><br/>
 
 </div>
 
@@ -75,21 +75,22 @@ Open to connecting and collaborating on thoughtful projects
 
 <h3>📄 AI Resume Analyzer</h3>
 
-<p>Analyzes resumes with NLP and generative AI to support resume insights and job matching.</p>
+Analyzes resumes with NLP and generative AI to support resume insights and job matching.
 
 <a href="https://github.com/Yash4774/ATS-RESUME-ANALYZER">
 <img src="https://raw.githubusercontent.com/Yash4774/Yash4774/main/resume-analyzer.svg" width="100%" alt="Resume Analyzer"/>
 </a>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>🏋️ AI Real-Time Gym Coach</h3>
 
-<p>Uses pose detection to track exercise form, count repetitions, and provide real-time feedback.</p>
+Uses pose detection to track exercise form, count repetitions, and provide real-time feedback.
 
 <a href="https://github.com/Yash4774/AI-REAL-TIME-GYM-COACH">
-<img src="https://raw.githubusercontent.com/Yash4774/Yash4774/main/gym-coach.svg" width="100%" alt="AI Gym Coach"/>
+<img src="https://raw.githubusercontent.com/Yash4774/Yash4774/main/gym-coach.svg" width="100%" alt="Gym Coach"/>
 </a>
 
 <br/>
@@ -104,18 +105,19 @@ Open to connecting and collaborating on thoughtful projects
 
 <h3>🎨 Neural Style Transfer</h3>
 
-<p>Explores artistic image transformation with AdaIN, PyTorch, and a Flask web application.</p>
+Explores artistic image transformation with AdaIN, PyTorch, and a Flask web application.
 
 <a href="https://github.com/Yash4774/Neural-Style-Transfer-AdaIN">
 <img src="https://raw.githubusercontent.com/Yash4774/Yash4774/main/style-transfer.svg" width="100%" alt="Neural Style Transfer"/>
 </a>
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3>📚 SnapClass</h3>
 
-<p>An AI-powered attendance system with facial and voice verification, live analytics, and Supabase-backed records.</p>
+An AI-powered attendance system with facial and voice verification, live analytics, and Supabase-backed records.
 
 <a href="https://github.com/Yash4774/snapclass">
 <img src="https://raw.githubusercontent.com/Yash4774/Yash4774/main/snapclass.svg" width="100%" alt="SnapClass"/>
@@ -143,27 +145,36 @@ Open to connecting and collaborating on thoughtful projects
 
 <br/>
 
-**LANGUAGES & WORKFLOW**
+### LANGUAGES & WORKFLOW
 
-<img src="https://skillicons.dev/icons?i=python,mysql,html,css,bash,jupyter,git&theme=dark" alt="Languages and workflow"/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-<br/><br/>
+<br/>
 
-**MACHINE LEARNING & DATA**
+### MACHINE LEARNING & DATA
 
-<img src="https://skillicons.dev/icons?i=pytorch,numpy,pandas,sklearn&theme=dark" alt="Machine learning and data"/>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
-<br/><br/>
+<br/>
 
-**APPLICATION TOOLS**
+### APPLICATION TOOLS
 
-<img src="https://skillicons.dev/icons?i=fastapi,streamlit,supabase&theme=dark" alt="Application tools"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Groq-111827?style=for-the-badge&logo=groq&logoColor=white"/>
-<img src="https://img.shields.io/badge/Agno-A855F7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-Retrieval--Augmented%20Generation-7C3AED?style=for-the-badge"/>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-111827?style=for-the-badge&logo=groq&logoColor=white)
+![Agno](https://img.shields.io/badge/Agno-A855F7?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-Retrieval--Augmented%20Generation-7C3AED?style=for-the-badge)
 
 </div>
 
@@ -175,21 +186,15 @@ Open to connecting and collaborating on thoughtful projects
 
 <div align="center">
 
-## ◈ GITHUB ACTIVITY
+## ◈ GITHUB AT A GLANCE
 
-*Consistency is built one contribution at a time.*
+*Code. Create. Contribute. Repeat.*
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Yash4774&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=A78BFA&dates=8B949E" width="95%" alt="GitHub streak statistics"/>
+<img src="https://streak-stats.demolab.com?user=Yash4774&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=A78BFA&dates=8B949E" width="95%" alt="GitHub contribution streak"/>
 
 <br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=Yash4774&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=C9D1D9" width="95%" alt="GitHub statistics"/>
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yash4774&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9" width="65%" alt="Most used languages"/>
 
 </div>
 
@@ -203,13 +208,29 @@ Open to connecting and collaborating on thoughtful projects
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/Yash4774/Yash4774/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Animated contribution snake"/>
+<img src="https://img.shields.io/badge/01-CREATING-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02-LEARNING-6366F1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03-BUILDING-7C3AED?style=for-the-badge"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://img.shields.io/badge/KEEP-CREATING-0891B2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/KEEP-LEARNING-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/KEEP-BUILDING-6366F1?style=for-the-badge"/>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/Yash4774/Yash4774/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/Yash4774/Yash4774/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    src="https://raw.githubusercontent.com/Yash4774/Yash4774/output/github-contribution-grid-snake.svg"
+    width="100%"
+    alt="Animated GitHub contribution snake"
+  />
+</picture>
+
+<br/><br/>
 
 </div>
 
@@ -217,7 +238,7 @@ Open to connecting and collaborating on thoughtful projects
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:172554,100:0891B2&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:6366F1,100:7C3AED&height=110&section=footer" width="100%"/>
 
 ## Thanks for visiting 👋
 
