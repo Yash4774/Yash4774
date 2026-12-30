@@ -1,125 +1,161 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:090D10,50:14231C,100:243F2C&text=SAHIL%20SRIVASTAVA&fontSize=43&fontColor=F4F7F2&fontAlignY=39&fontFamily=Outfit&desc=AI%2FML%20ENGINEERING%20%20%C2%B7%20%20PYTHON%20%20%C2%B7%20%20PRODUCT%20BUILDER&descSize=13&descAlignY=60&animation=fadeIn" width="100%" alt="Sahil Srivastava — AI/ML engineering, Python, product builder" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=185&color=0:171411,45:3A231C,78:7C2D20,100:D97742&text=Sahil%20Srivastava&fontSize=47&fontColor=FFF8F0&fontAlignY=38&fontFamily=Outfit&desc=AI%2FML%20DEVELOPER%20%20%C2%B7%20%20PYTHON%20BUILDER&descSize=13&descAlignY=60&animation=fadeIn" width="100%" alt="Sahil Srivastava — AI/ML Developer and Python Builder" />
 
 <br />
 
-<p><strong>Ideas in. Useful software out.</strong><br />
-I build practical AI projects and learn by shipping them.</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=4200&pause=1400&color=F7B955&center=true&vCenter=true&width=680&height=36&lines=%3E+building+useful+AI+applications;%3E+exploring+NLP%2C+RAG%2C+and+computer+vision;%3E+learning+by+shipping+real+projects" alt="Building useful AI applications · Exploring NLP, RAG, and computer vision · Learning by shipping real projects" />
 
-<a href="https://github.com/Yash4774?tab=repositories"><img src="https://img.shields.io/badge/SELECTED%20WORK-EXPLORE-BAF266?style=flat-square&labelColor=171C19&color=BAF266" alt="Explore selected work" /></a>
+<br />
+
+<a href="https://github.com/Yash4774?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-F7B955?style=for-the-badge&labelColor=201A17&logo=github&logoColor=FFF8F0" alt="Explore projects" /></a>
 &nbsp;
-<a href="https://www.linkedin.com/in/sahil-kumar-102198279"><img src="https://img.shields.io/badge/LET'S%20CONNECT-LINKEDIN-171C19?style=flat-square&labelColor=171C19&color=28332B&logo=linkedin&logoColor=BAF266" alt="Connect on LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/sahil-kumar-102198279"><img src="https://img.shields.io/badge/LET'S%20CONNECT-E8DED2?style=for-the-badge&labelColor=201A17&logo=linkedin&logoColor=F7B955" alt="Connect on LinkedIn" /></a>
 
 <br /><br />
 
-<a href="#work">WORK</a> &nbsp; / &nbsp; <a href="#stack">STACK</a> &nbsp; / &nbsp; <a href="#now">NOW</a>
+<a href="#about">ABOUT</a> &nbsp; · &nbsp; <a href="#projects">PROJECTS</a> &nbsp; · &nbsp; <a href="#toolkit">TOOLKIT</a> &nbsp; · &nbsp; <a href="#progress">PROGRESS</a>
 
 </div>
 
 <br />
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:BAF266,50:49C6A5,100:BAF266" width="90%" alt="" />
-<a id="work"></a>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:F7B955,50:EF6F51,100:F7B955" width="88%" alt="" />
+<a id="about"></a>
 
-## Selected work
+## About me
 
-Four experiments in applied AI, vision, and useful tooling.
+I’m an aspiring AI/ML developer from India. I like taking an idea from a rough experiment to a useful, working tool. My projects explore computer vision, NLP, and generative AI.
+</div>
+
+<br />
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:F7B955,50:EF6F51,100:F7B955" width="88%" alt="" />
+<a id="projects"></a>
+
+## Selected projects
+
+*A few things I’ve been making and learning from.*
 </div>
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-<sub>01 &nbsp; / &nbsp; NLP + GENERATIVE AI</sub>
+<img src="https://img.shields.io/badge/01-NLP%20%2B%20GEN%20AI-B85C38?style=flat-square&labelColor=201A17" alt="NLP and generative AI" />
 
 ### AI Resume Analyzer
+Resume insights and job matching with NLP and generative AI.
 
-Resume insights and job matching with language models.
-
-<a href="https://github.com/Yash4774/ATS-RESUME-ANALYZER">VIEW REPOSITORY ↗</a>
+<a href="https://github.com/Yash4774/ATS-RESUME-ANALYZER"><img src="https://img.shields.io/badge/VIEW%20PROJECT-201A17?style=for-the-badge&logo=github&logoColor=F7B955" alt="View AI Resume Analyzer" /></a>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-<sub>02 &nbsp; / &nbsp; COMPUTER VISION</sub>
+<img src="https://img.shields.io/badge/02-COMPUTER%20VISION-C66A4A?style=flat-square&labelColor=201A17" alt="Computer vision" />
 
 ### Real-Time Gym Coach
+Pose tracking for exercise form, repetition counts, and live feedback.
 
-Pose tracking for exercise form, rep counts, and live feedback.
-
-<a href="https://github.com/Yash4774/AI-REAL-TIME-GYM-COACH">SOURCE ↗</a> &nbsp; · &nbsp; <a href="https://ai-realtime-gym-assist.netlify.app/">LIVE DEMO ↗</a>
+<a href="https://github.com/Yash4774/AI-REAL-TIME-GYM-COACH"><img src="https://img.shields.io/badge/REPOSITORY-201A17?style=for-the-badge&logo=github&logoColor=F7B955" alt="View Gym Coach repository" /></a>
+<br /><a href="https://ai-realtime-gym-assist.netlify.app/">Live demo ↗</a>
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-<sub>03 &nbsp; / &nbsp; DEEP LEARNING</sub>
+<img src="https://img.shields.io/badge/03-DEEP%20LEARNING-B85C38?style=flat-square&labelColor=201A17" alt="Deep learning" />
 
 ### Neural Style Transfer
-
 Artistic image transformation with AdaIN, PyTorch, and Flask.
 
-<a href="https://github.com/Yash4774/Neural-Style-Transfer-AdaIN">VIEW REPOSITORY ↗</a>
+<a href="https://github.com/Yash4774/Neural-Style-Transfer-AdaIN"><img src="https://img.shields.io/badge/VIEW%20PROJECT-201A17?style=for-the-badge&logo=github&logoColor=F7B955" alt="View Neural Style Transfer" /></a>
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" align="center" valign="top">
 
-<sub>04 &nbsp; / &nbsp; AI APPLICATION</sub>
+<img src="https://img.shields.io/badge/04-APPLIED%20AI-C66A4A?style=flat-square&labelColor=201A17" alt="Applied AI" />
 
 ### SnapClass
+Attendance with face and voice verification, analytics, and Supabase.
 
-Attendance with face and voice verification, live analytics, and Supabase.
-
-<a href="https://github.com/Yash4774/snapclass">VIEW REPOSITORY ↗</a>
+<a href="https://github.com/Yash4774/snapclass"><img src="https://img.shields.io/badge/VIEW%20PROJECT-201A17?style=for-the-badge&logo=github&logoColor=F7B955" alt="View SnapClass" /></a>
 
 </td>
 </tr>
 </table>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:BAF266,50:49C6A5,100:BAF266" width="90%" alt="" />
-<a id="stack"></a>
 
-## Tools I reach for
+<br />
+<a href="https://github.com/Yash4774?tab=repositories"><img src="https://img.shields.io/badge/BROWSE%20ALL%20REPOSITORIES-8A3F2B?style=for-the-badge&labelColor=201A17&logo=github&logoColor=FFF8F0" alt="Browse all repositories" /></a>
+<br /><br />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:F7B955,50:EF6F51,100:F7B955" width="88%" alt="" />
+<a id="toolkit"></a>
 
-</div>
-
-<table>
-<tr><td><strong>Build</strong></td><td>Python · SQL · HTML · CSS · Bash · Git · Jupyter</td></tr>
-<tr><td><strong>Learn</strong></td><td>PyTorch · Hugging Face · NumPy · Pandas · Scikit-learn</td></tr>
-<tr><td><strong>Ship</strong></td><td>FastAPI · Streamlit · Supabase · Groq · Agno</td></tr>
-<tr><td><strong>Explore</strong></td><td>RAG · Transformers · AI agents · Computer vision · Real-time AI</td></tr>
-</table>
+## Toolkit
 
 <br />
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:BAF266,50:49C6A5,100:BAF266" width="90%" alt="" />
-<a id="now"></a>
+![Python](https://img.shields.io/badge/Python-F7B955?style=flat-square&logo=python&logoColor=201A17)
+![SQL](https://img.shields.io/badge/SQL-EF6F51?style=flat-square&logo=mysql&logoColor=201A17)
+![PyTorch](https://img.shields.io/badge/PyTorch-C66A4A?style=flat-square&logo=pytorch&logoColor=201A17)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-F7B955?style=flat-square&logo=huggingface&logoColor=201A17)
+![NumPy](https://img.shields.io/badge/NumPy-B85C38?style=flat-square&logo=numpy&logoColor=FFF8F0)
+![Pandas](https://img.shields.io/badge/Pandas-EF6F51?style=flat-square&logo=pandas&logoColor=201A17)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-C66A4A?style=flat-square&logo=scikitlearn&logoColor=201A17)
+![FastAPI](https://img.shields.io/badge/FastAPI-F7B955?style=flat-square&logo=fastapi&logoColor=201A17)
+![Streamlit](https://img.shields.io/badge/Streamlit-B85C38?style=flat-square&logo=streamlit&logoColor=FFF8F0)
+![Supabase](https://img.shields.io/badge/Supabase-EF6F51?style=flat-square&logo=supabase&logoColor=201A17)
+![Git](https://img.shields.io/badge/Git-C66A4A?style=flat-square&logo=git&logoColor=201A17)
 
-## Building, learning, iterating
+<br /><br />
 
-Currently exploring practical AI systems and end-to-end product development.
+**Currently exploring:** RAG · Transformers · AI agents · Computer vision · Real-time AI
+
+<br />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:F7B955,50:EF6F51,100:F7B955" width="88%" alt="" />
+<a id="progress"></a>
+
+## GitHub progress
+
+*Projects, contributions, and consistency over time.*
 
 <br />
 
+<a href="https://github.com/Yash4774"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Yash4774&show_icons=true&hide_title=true&hide_border=true&bg_color=201A17&text_color=E8DED2&icon_color=F7B955&title_color=EF6F51&include_all_commits=true" alt="GitHub stats" /></a>
+&nbsp;
+<a href="https://github.com/Yash4774"><img height="165" src="https://streak-stats.demolab.com?user=Yash4774&theme=transparent&hide_border=true&background=201A17&ring=F7B955&fire=EF6F51&currStreakLabel=F7B955&sideLabels=E8DED2&dates=9B8F83" alt="GitHub contribution streak" /></a>
+
+<br /><br />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Yash4774&bg_color=201A17&color=E8DED2&line=F7B955&point=EF6F51&area=true&hide_border=true" width="94%" alt="GitHub contribution activity graph" />
+
+<br /><br />
+
+<sub>Contribution trail · refreshes daily</sub>
+<br />
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yash4774/Yash4774/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yash4774/Yash4774/output/github-contribution-grid-snake.svg" />
-  <img src="https://raw.githubusercontent.com/Yash4774/Yash4774/output/github-contribution-grid-snake.svg" width="88%" alt="Animated contribution graph" />
+  <img src="https://raw.githubusercontent.com/Yash4774/Yash4774/output/github-contribution-grid-snake.svg" width="94%" alt="Animated GitHub contribution graph" />
 </picture>
 
 <br /><br />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:F7B955,50:EF6F51,100:F7B955" width="88%" alt="" />
+<a id="connect"></a>
 
-<a href="https://github.com/Yash4774?tab=repositories">MORE ON GITHUB</a> &nbsp; · &nbsp;
-<a href="https://www.linkedin.com/in/sahil-kumar-102198279">LINKEDIN</a> &nbsp; · &nbsp;
-<a href="https://www.youtube.com/@Cinephile.47">YOUTUBE</a>
+## Let’s connect
+
+If one of these projects catches your eye, I’d be glad to hear what you think.
+
+[GitHub](https://github.com/Yash4774) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/sahil-kumar-102198279) &nbsp; · &nbsp; [YouTube](https://www.youtube.com/@Cinephile.47)
 
 <br /><br />
 
-<sub>Curious by default. Better with every build.</sub>
+<sub>Curious by default. Always learning by building.</sub>
 
 </div>
