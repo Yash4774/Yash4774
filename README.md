@@ -1,14 +1,12 @@
 <div align="center">
 
-<!-- ANIMATED HERO -->
+<!-- ═══════════════ HERO ═══════════════ -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&duration=2400&pause=900&color=22D3EE&center=true&vCenter=true&width=820&height=72&lines=Sahil+Srivastava;AI%2FML+Learner;Python+Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,25:172554,55:312E81,80:4338CA,100:0891B2&text=Sahil%20Srivastava&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AI%2FML%20Developer%20%7C%20Python%20Developer&descSize=17&descAlignY=58&animation=fadeIn" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:22D3EE,50:6366F1,100:A78BFA" width="100%"/>
+<br/>
 
-<h3>Building practical AI, machine learning & web projects</h3>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2600&pause=800&color=A78BFA&center=true&vCenter=true&width=820&height=48&lines=Exploring+RAG%2C+NLP+and+computer+vision;Learning+CNNs%2C+RNNs+and+deep+learning;Turning+ideas+into+useful+software" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2200&pause=800&color=22D3EE&center=true&vCenter=true&width=850&height=50&lines=Building+Intelligent+Applications;Exploring+Generative+AI+%26+RAG;Computer+Vision+%7C+NLP+%7C+Deep+Learning;Turning+Ideas+Into+Reality" width="100%"/>
 
 <br/>
 
@@ -18,40 +16,48 @@
 
 <br/><br/>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:22D3EE,50:6366F1,100:A78BFA" width="90%"/>
+
 </div>
 
----
+<!-- ═══════════════ ABOUT ═══════════════ -->
+
+<h2 align="center">◈ ABOUT ME</h2>
 
 <div align="center">
 
-## ◈ ABOUT ME
-
-*Exploring technology. Building ideas. Creating impact.*
+<i>Exploring technology. Building ideas. Creating impact.</i>
 
 </div>
 
 I'm an aspiring AI/ML developer from India who enjoys turning ideas into practical software. My projects explore how machine learning, computer vision, and language technologies can make everyday tools more useful.
 
+<br/>
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-🌱 **Currently learning**
+### 🌱 Currently learning
 
 AI and machine learning
 
-🔎 **Exploring**
+<br/>
+
+### 🔎 Exploring
 
 Computer vision, NLP, and generative AI
 
 </td>
 <td width="50%" valign="top">
 
-🛠️ **My approach**
+### 🛠️ My approach
 
 Learning by building end-to-end projects
 
-🤝 **Collaboration**
+<br/>
+
+### 🤝 Collaboration
 
 Open to connecting and collaborating on thoughtful projects
 
@@ -59,43 +65,76 @@ Open to connecting and collaborating on thoughtful projects
 </tr>
 </table>
 
----
+<br/>
 
 <div align="center">
 
-## ◈ FEATURED PROJECTS
-
-*Things I've built and experimented with.*
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:22D3EE,50:6366F1,100:A78BFA" width="90%"/>
 
 </div>
+
+<!-- ═══════════════ PROJECTS ═══════════════ -->
+
+<h2 align="center">◈ FEATURED PROJECTS</h2>
+
+<div align="center">
+
+<i>Things I've built and experimented with.</i>
+
+</div>
+
+<br/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/01-AI%20%2F%20NLP-0891B2?style=for-the-badge"/>
+
 <h3>📄 AI Resume Analyzer</h3>
+
+</div>
 
 Analyzes resumes with NLP and generative AI to support resume insights and job matching.
 
+<br/>
+
+<div align="center">
+
 <a href="https://github.com/Yash4774/ATS-RESUME-ANALYZER">
-<img src="https://raw.githubusercontent.com/Yash4774/Yash4774/main/resume-analyzer.svg" width="100%" alt="Resume Analyzer"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-161B22?style=for-the-badge&logo=github&logoColor=22D3EE"/>
 </a>
 
-</td>
+</div>
 
+</td>
 <td width="50%" valign="top">
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/02-COMPUTER%20VISION-7C3AED?style=for-the-badge"/>
 
 <h3>🏋️ AI Real-Time Gym Coach</h3>
 
-Uses pose detection to track exercise form, count repetitions, and provide real-time feedback.
+</div>
 
-<a href="https://github.com/Yash4774/AI-REAL-TIME-GYM-COACH">
-<img src="https://raw.githubusercontent.com/Yash4774/Yash4774/main/gym-coach.svg" width="100%" alt="Gym Coach"/>
-</a>
+Uses pose detection to track exercise form, count repetitions, and provide real-time feedback.
 
 <br/>
 
+<div align="center">
+
+<a href="https://github.com/Yash4774/AI-REAL-TIME-GYM-COACH">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-161B22?style=for-the-badge&logo=github&logoColor=A78BFA"/>
+</a>
+
+<br/><br/>
+
 <a href="https://ai-realtime-gym-assist.netlify.app/">↗ Explore the live project</a>
+
+</div>
 
 </td>
 </tr>
@@ -103,49 +142,78 @@ Uses pose detection to track exercise form, count repetitions, and provide real-
 <tr>
 <td width="50%" valign="top">
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/03-DEEP%20LEARNING-6366F1?style=for-the-badge"/>
+
 <h3>🎨 Neural Style Transfer</h3>
+
+</div>
 
 Explores artistic image transformation with AdaIN, PyTorch, and a Flask web application.
 
+<br/>
+
+<div align="center">
+
 <a href="https://github.com/Yash4774/Neural-Style-Transfer-AdaIN">
-<img src="https://raw.githubusercontent.com/Yash4774/Yash4774/main/style-transfer.svg" width="100%" alt="Neural Style Transfer"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-161B22?style=for-the-badge&logo=github&logoColor=22D3EE"/>
 </a>
 
-</td>
+</div>
 
+</td>
 <td width="50%" valign="top">
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/04-AI%20APPLICATION-0891B2?style=for-the-badge"/>
 
 <h3>📚 SnapClass</h3>
 
+</div>
+
 An AI-powered attendance system with facial and voice verification, live analytics, and Supabase-backed records.
 
+<br/>
+
+<div align="center">
+
 <a href="https://github.com/Yash4774/snapclass">
-<img src="https://raw.githubusercontent.com/Yash4774/Yash4774/main/snapclass.svg" width="100%" alt="SnapClass"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-161B22?style=for-the-badge&logo=github&logoColor=A78BFA"/>
 </a>
+
+</div>
 
 </td>
 </tr>
 </table>
 
+<br/>
+
 <div align="center">
 
 <a href="https://github.com/Yash4774?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE%20ALL%20PROJECTS-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-0891B2?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
----
+<br/>
+
+<!-- ═══════════════ TECH STACK ═══════════════ -->
 
 <div align="center">
 
-## ◈ TECH STACK & INTERESTS
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:22D3EE,50:6366F1,100:A78BFA" width="90%"/>
 
-*Tools and technologies I work with and explore.*
+<h2>◈ TECH STACK & INTERESTS</h2>
 
-<br/>
+<i>Tools and technologies I work with and explore.</i>
 
-### LANGUAGES & WORKFLOW
+<br/><br/>
+
+### 01 / LANGUAGES & WORKFLOW
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -157,7 +225,7 @@ An AI-powered attendance system with facial and voice verification, live analyti
 
 <br/>
 
-### MACHINE LEARNING & DATA
+### 02 / MACHINE LEARNING & DATA
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
@@ -167,7 +235,7 @@ An AI-powered attendance system with facial and voice verification, live analyti
 
 <br/>
 
-### APPLICATION TOOLS
+### 03 / APPLICATION TOOLS
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
@@ -178,35 +246,43 @@ An AI-powered attendance system with facial and voice verification, live analyti
 
 </div>
 
+<br/>
+
 **ML concepts:** CNNs · RNNs · Supervised Learning · Unsupervised Learning · Reinforcement Learning (DQN)
 
 **Interests:** NLP & Transformers · Retrieval-Augmented Generation (RAG) · AI Agents · Computer Vision · Real-Time AI
 
----
+<br/>
+
+<!-- ═══════════════ GITHUB ACTIVITY ═══════════════ -->
 
 <div align="center">
 
-## ◈ GITHUB AT A GLANCE
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:22D3EE,50:6366F1,100:A78BFA" width="90%"/>
 
-*Code. Create. Contribute. Repeat.*
+<h2>◈ GITHUB AT A GLANCE</h2>
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Yash4774&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=A78BFA&dates=8B949E" width="95%" alt="GitHub contribution streak"/>
+<i>Code. Create. Contribute. Repeat.</i>
 
 <br/><br/>
 
+<img src="https://streak-stats.demolab.com?user=Yash4774&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=A78BFA&currStreakLabel=22D3EE&sideLabels=A78BFA&dates=8B949E" width="95%" alt="GitHub contribution streak"/>
+
 </div>
 
----
+<br/>
+
+<!-- ═══════════════ CONTRIBUTIONS ═══════════════ -->
 
 <div align="center">
 
-## ◈ CONTRIBUTION JOURNEY
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:22D3EE,50:6366F1,100:A78BFA" width="90%"/>
 
-*Every contribution tells a story.*
+<h2>◈ CONTRIBUTION JOURNEY</h2>
 
-<br/>
+<i>Every contribution tells a story.</i>
+
+<br/><br/>
 
 <img src="https://img.shields.io/badge/01-CREATING-0891B2?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/02-LEARNING-6366F1?style=for-the-badge"/>
@@ -234,17 +310,17 @@ An AI-powered attendance system with facial and voice verification, live analyti
 
 </div>
 
----
+<!-- ═══════════════ FOOTER ═══════════════ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:6366F1,100:7C3AED&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=170&color=0:0891B2,35:312E81,70:172554,100:020617&section=footer" width="100%"/>
 
-## Thanks for visiting 👋
+<h2>Thanks for visiting 👋</h2>
 
 If a project catches your eye, explore the repo, share feedback, or connect with me.
 
-<br/>
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=Yash4774&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" alt="Profile views"/>
 
@@ -265,5 +341,9 @@ If a project catches your eye, explore the repo, share feedback, or connect with
 <br/><br/>
 
 <sub>Designed with curiosity and built with consistency.</sub>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:22D3EE,50:6366F1,100:A78BFA" width="100%"/>
 
 </div>
