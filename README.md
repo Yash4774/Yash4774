@@ -126,8 +126,6 @@ Attendance with face and voice verification, analytics, and Supabase.
 
 <br />
 
-<a href="https://github.com/Yash4774"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Yash4774&show_icons=true&hide_title=true&hide_border=true&bg_color=201A17&text_color=E8DED2&icon_color=F7B955&title_color=EF6F51&include_all_commits=true" alt="GitHub stats" /></a>
-&nbsp;
 <a href="https://github.com/Yash4774"><img height="165" src="https://streak-stats.demolab.com?user=Yash4774&theme=transparent&hide_border=true&background=201A17&ring=F7B955&fire=EF6F51&currStreakLabel=F7B955&sideLabels=E8DED2&dates=9B8F83" alt="GitHub contribution streak" /></a>
 
 <br /><br />
@@ -146,13 +144,7 @@ Attendance with face and voice verification, analytics, and Supabase.
 
 <br /><br />
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:F7B955,50:EF6F51,100:F7B955" width="88%" alt="" />
-<a id="connect"></a>
 
-## Let’s connect
-
-If one of these projects catches your eye, I’d be glad to hear what you think.
-
-[GitHub](https://github.com/Yash4774) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/sahil-kumar-102198279) &nbsp; · &nbsp; [YouTube](https://www.youtube.com/@Cinephile.47)
 
 <br /><br />
 
