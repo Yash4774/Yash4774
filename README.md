@@ -137,11 +137,11 @@ Attendance with face and voice verification, analytics, and Supabase.
 <br />
 
 <p align="center">
-  <a href="https://github.com/Yash4774"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yash4774&theme=default&bg_color=201A17&title_color=F7B955&text_color=E8DED2&border_color=5A3A2E&icon_color=EF6F51&chart_color=F7B955" width="100%" alt="Top languages across my repositories" /></a>
+  <a href="https://github.com/Yash4774"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yash4774&theme=default&bg_color=201A17&title_color=F7B955&text_color=E8DED2&border_color=5A3A2E&icon_color=EF6F51&chart_color=F7B955" width="49%" alt="Top languages across my repositories" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Yash4774"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Yash4774&theme=default&bg_color=201A17&title_color=F7B955&text_color=E8DED2&border_color=5A3A2E&icon_color=EF6F51&chart_color=F7B955" width="100%" alt="Languages with the most commits" /></a>
+  <a href="https://github.com/Yash4774"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Yash4774&theme=default&bg_color=201A17&title_color=F7B955&text_color=E8DED2&border_color=5A3A2E&icon_color=EF6F51&chart_color=F7B955" width="49%" alt="Languages with the most commits" /></a>
 </p>
 
 <br /><br />
@@ -160,6 +160,6 @@ Attendance with face and voice verification, analytics, and Supabase.
 
 <br /><br />
 
-<sub>Curious by default. Always learning by building.</sub>
+<h3 align="center">⭐ If you find my work helpful, please give this repository a star! ⭐</h3>
 
 </div>
