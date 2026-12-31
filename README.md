@@ -1,20 +1,20 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=185&color=0:171411,45:3A231C,78:7C2D20,100:D97742&text=Sahil%20Srivastava&fontSize=47&fontColor=FFF8F0&fontAlignY=38&fontFamily=Outfit&desc=AI%2FML%20DEVELOPER%20%20%C2%B7%20%20PYTHON%20BUILDER&descSize=13&descAlignY=60&animation=fadeIn" width="100%" alt="Sahil Srivastava — AI/ML Developer and Python Builder" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=175&color=0:171411,45:3A231C,78:7C2D20,100:D97742&text=Sahil%20Srivastava&fontSize=48&fontColor=FFF8F0&fontAlignY=38&fontFamily=Manrope&desc=AI%2FML%20DEVELOPER%20%20%C2%B7%20%20PYTHON%20BUILDER&descSize=12&descAlignY=60&animation=fadeIn" width="100%" alt="Sahil Srivastava — AI/ML Developer and Python Builder" />
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=4200&pause=1400&color=F7B955&center=true&vCenter=true&width=680&height=36&lines=%3E+building+useful+AI+applications;%3E+exploring+NLP%2C+RAG%2C+and+computer+vision;%3E+learning+by+shipping+real+projects" alt="Building useful AI applications · Exploring NLP, RAG, and computer vision · Learning by shipping real projects" />
-
-<br />
-
-<a href="https://github.com/Yash4774?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-F7B955?style=for-the-badge&labelColor=201A17&logo=github&logoColor=FFF8F0" alt="Explore projects" /></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/sahil-kumar-102198279"><img src="https://img.shields.io/badge/LET'S%20CONNECT-E8DED2?style=for-the-badge&labelColor=201A17&logo=linkedin&logoColor=F7B955" alt="Connect on LinkedIn" /></a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=4500&pause=1400&color=F7B955&center=true&vCenter=true&width=620&height=34&lines=%3E+building+useful+AI+applications;%3E+exploring+NLP%2C+RAG%2C+and+computer+vision;%3E+learning+by+shipping+real+projects" alt="Building useful AI applications · Exploring NLP, RAG, and computer vision · Learning by shipping real projects" />
 
 <br /><br />
 
-<a href="#about">ABOUT</a> &nbsp; · &nbsp; <a href="#projects">PROJECTS</a> &nbsp; · &nbsp; <a href="#toolkit">TOOLKIT</a> &nbsp; · &nbsp; <a href="#progress">PROGRESS</a>
+<a href="#about"><img src="https://img.shields.io/badge/01-ABOUT-201A17?style=flat-square&labelColor=B85C38" alt="About" /></a>
+&nbsp;
+<a href="#projects"><img src="https://img.shields.io/badge/02-PROJECTS-201A17?style=flat-square&labelColor=C66A4A" alt="Projects" /></a>
+&nbsp;
+<a href="#toolkit"><img src="https://img.shields.io/badge/03-TOOLKIT-201A17?style=flat-square&labelColor=F7B955" alt="Toolkit" /></a>
+&nbsp;
+<a href="#progress"><img src="https://img.shields.io/badge/04-PROGRESS-201A17?style=flat-square&labelColor=EF6F51" alt="Progress" /></a>
 
 </div>
 
