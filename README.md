@@ -132,19 +132,12 @@ Attendance with face and voice verification, analytics, and Supabase.
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yash4774&bg_color=201A17&color=E8DED2&line=F7B955&point=EF6F51&area=true&hide_border=true" width="94%" alt="GitHub contribution activity graph" />
 
-<br /><br />
+<br />
+<div align="center">
+<a href="https://github.com/Yash4774"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yash4774&theme=default&bg_color=201A17&title_color=F7B955&text_color=E8DED2&border_color=5A3A2E&icon_color=EF6F51&chart_color=F7B955" width="48%" alt="Top languages across my repositories" /></a><a href="https://github.com/Yash4774"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Yash4774&theme=default&bg_color=201A17&title_color=F7B955&text_color=E8DED2&border_color=5A3A2E&icon_color=EF6F51&chart_color=F7B955" width="48%" alt="Languages with the most commits" /></a>
+</div>
 
 <br />
-
-<p align="center">
-  <a href="https://github.com/Yash4774"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Yash4774&theme=default&bg_color=201A17&title_color=F7B955&text_color=E8DED2&border_color=5A3A2E&icon_color=EF6F51&chart_color=F7B955" width="49%" alt="Top languages across my repositories" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Yash4774"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Yash4774&theme=default&bg_color=201A17&title_color=F7B955&text_color=E8DED2&border_color=5A3A2E&icon_color=EF6F51&chart_color=F7B955" width="49%" alt="Languages with the most commits" /></a>
-</p>
-
-<br /><br />
 
 <sub>Contribution trail · refreshes daily</sub>
 <br />
